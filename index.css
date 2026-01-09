@@ -1,0 +1,63 @@
+.parent{
+  height: 100vh;
+  width:100%;
+  background-color: pink;
+  color:black;
+}
+.front{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.front img{
+  height:40px;
+  width:40px;
+  border:1px solid white;
+  margin-left:20px;
+}
+.front button{
+  background-color: red;
+  margin-right:20px
+}
+.bottom{
+  display:flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.first{
+  height:550px;
+  width:850px;
+  border:2px solid blue;
+}
+.second{
+  height:550px;
+  width:500px;
+  border:2px solid blue
+}
+.first .btn{
+  display:flex;
+}
+.first .btn button{
+  margin:5px;
+}
+.first .image{
+  display:flex;
+  margin:7px;
+}
+.first .image img{
+  height:50px;
+  width:50px;
+}
+.second img{
+  height:100%;
+  width:100%
+}
+.redbtn{
+  background-color: red;
+}
+.nav{
+  display: flex;
+}
+.nav a{
+  margin:10px;
+}
